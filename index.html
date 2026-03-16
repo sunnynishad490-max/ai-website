@@ -1,1 +1,34 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Caption Generator</title>
+<style>
+body {font-family: Arial; text-align:center; padding:40px;}
+input {padding:10px; width:250px;}
+button {padding:10px 20px;}
+</style>
+</head>
+
+<body>
+
+<h1>AI Caption Generator</h1>
+<p>Write your topic:</p>
+
+<input id="topic" placeholder="Enter topic">
+<br><br>
+
+<button onclick="generate()">Generate Caption</button>
+
+<p id="result"></p>
+
+<script>
+function generate() {
+let topic = document.getElementById("topic").value;
+document.getElementById("result").innerText =
+"Amazing post about " + topic + " 🔥 #instagram #viral";
+}
+</script>
+
+</body>
+</html>
